@@ -1,0 +1,265 @@
+/* RESET */
+
+*{
+box-sizing:border-box;
+max-width:100%;
+}
+
+body{
+margin:0;
+font-family: Arial, Helvetica, sans-serif;
+background:#f5f7fa;
+overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+flex-wrap:wrap;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:#333;
+}
+
+/* HERO */
+
+.hero{
+height:500px;
+background-image:url("imagem.png");
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+
+position:relative;
+color:white;
+padding:20px;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.35);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+max-width:600px;
+margin:auto;
+}
+
+/* BOTÃO */
+
+.btn{
+background:#2db5a3;
+padding:12px 25px;
+border-radius:20px;
+color:white;
+text-decoration:none;
+display:inline-block;
+margin-top:15px;
+}
+
+/* SERVICIOS */
+
+.servicios{
+padding:40px 20px;
+text-align:center;
+}
+
+.servicios-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:15px;
+max-width:800px;
+margin:auto;
+padding:0 10px;
+}
+
+.servicio{
+background:#f3f3f3;
+padding:12px;
+border-radius:8px;
+font-size:14px;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 2px 8px rgba(0,0,0,0.05);
+text-align:center;
+}
+
+.servicio:hover{
+background:#2b8cff;
+color:white;
+transform:translateY(-3px);
+box-shadow:0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* INFO CLINICA */
+
+.info-clinica{
+padding:40px 20px;
+background:white;
+}
+
+.info-container{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+max-width:1000px;
+margin:auto;
+padding:0 15px;
+}
+
+.dias{
+display:flex;
+gap:25px;
+margin-top:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.dias div{
+text-align:center;
+min-width:60px;
+}
+
+.contacto-info{
+font-size:16px;
+line-height:30px;
+word-break:break-word;
+}
+
+/* RESERVA */
+
+.reserva{
+text-align:center;
+padding:40px 20px;
+}
+
+.reserva input,
+.reserva select{
+padding:10px;
+margin:10px;
+max-width:200px;
+width:100%;
+}
+
+.reserva button{
+padding:10px 20px;
+background:#2db5a3;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* IMAGENS */
+
+img{
+max-width:100%;
+height:auto;
+display:block;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#333;
+color:white;
+word-break:break-word;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+header{
+flex-direction:column;
+gap:10px;
+text-align:center;
+padding:20px;
+}
+
+nav a{
+display:block;
+margin:5px 0;
+}
+
+.hero{
+height:350px;
+}
+
+.hero h1{
+font-size:26px;
+padding:0 10px;
+}
+
+.hero p{
+font-size:15px;
+padding:0 10px;
+}
+
+.servicios-grid{
+grid-template-columns:1fr;
+}
+
+.info-container{
+flex-direction:column;
+gap:20px;
+align-items:center;
+}
+
+.dias{
+flex-direction:column;
+gap:10px;
+}
+
+.reserva input,
+.reserva select{
+max-width:100%;
+}
+}
+.galeria-grid{
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.galeria-grid img{
+width:100px;
+border-radius:10px;
+}
+
+/* celular */
+
+@media (max-width:200px){
+
+.galeria-grid{
+flex-direction:column;
+align-items:center;
+}
+
+.galeria-grid img{
+width:60%;
+}
+
+}

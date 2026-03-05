@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Panel Administración</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h2>Panel de Administración</h2>
+    </header>
+
+    <section class="admin">
+      <h2>Citas registradas</h2>
+
+      <ul id="listaConsultas"></ul>
+    </section>
+
+    <script>
+      function mostrarConsultas() {
+        let lista = document.getElementById("listaConsultas");
+
+        lista.innerHTML = "";
+
+        let consultas = JSON.parse(localStorage.getItem("consultas")) || [];
+
+        consultas.forEach((c, index) => {
+          let li = document.createElement("li");
+
+          li.innerHTML = `
+${c.fecha} - ${c.hora} - ${c.tratamiento}
+<button onclick="eliminarConsulta(${index})">Eliminar</button>
+`;
+
+          lista.appendChild(li);
+        });
+      }
+
+      function eliminarConsulta(index) {
+        let consultas = JSON.parse(localStorage.getItem("consultas")) || [];
+
+        consultas.splice(index, 1);
+
+        localStorage.setItem("consultas", JSON.stringify(consultas));
+
+        mostrarConsultas();
+      }
+
+      mostrarConsultas();
+    </script>
+  </body>
+</html>
