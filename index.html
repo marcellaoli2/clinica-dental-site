@@ -29,16 +29,34 @@
     </section>
     <section id="servicios" class="servicios">
 <h2>Nuestros servicios</h2>
-
 <div class="servicios-grid">
+<div class="servicio" onclick="selecionarServicio('Implantes dentales')">
+Implantes dentales
+</div>
 
-<div class="servicio">Implantes dentales</div>
-<div class="servicio">Blanqueamiento</div>
-<div class="servicio">Ortodoncia</div>
-<div class="servicio">Limpieza dental</div>
-<div class="servicio">Extracción de dientes</div>
-<div class="servicio">Diseño de sonrisa</div>
-<div class="servicio">Prótesis dentales</div>
+<div class="servicio" onclick="selecionarServicio('Blanqueamiento')">
+Blanqueamiento
+</div>
+
+<div class="servicio" onclick="selecionarServicio('Ortodoncia')">
+Ortodoncia
+</div>
+
+<div class="servicio" onclick="selecionarServicio('Limpieza dental')">
+Limpieza dental
+</div>
+
+<div class="servicio" onclick="selecionarServicio('Extracción de dientes')">
+Extracción de dientes
+</div>
+
+<div class="servicio" onclick="selecionarServicio('Diseño de sonrisa')">
+Diseño de sonrisa
+</div>
+
+<div class="servicio" onclick="selecionarServicio('Prótesis dentales')">
+Prótesis dentales
+</div>
 </div>
 </section>
     <section class="info-clinica">
@@ -112,8 +130,12 @@
 
       <select id="tratamiento">
         <option>Limpieza dental</option>
-        <option>Implante</option>
+        <option>Implantes dentales</option>
         <option>Ortodoncia</option>
+        <option>Blanqueamiento</option>
+        <option>Extracción de dientes</option>
+        <option>Diseño de sonrisa</option>
+        <option>Prótesis dentales</option>
       </select>
 
       <button onclick="reservarCita()">Reservar</button>

@@ -21,3 +21,20 @@ function reservarCita() {
 
   alert("Cita reservada correctamente");
 }
+function selecionarServicio(servicio) {
+
+    const select = document.getElementById("tratamiento");
+
+    if(select){
+        select.value = servicio;
+    }
+
+    const reserva = document.querySelector(".reserva");
+
+    if(reserva){
+        reserva.scrollIntoView({
+            behavior: "smooth"
+        });
+    }
+
+}
